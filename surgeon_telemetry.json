@@ -23,9 +23,9 @@
     "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no10.txt"
   ],
   "fetched_sources": 9,
-  "extracted_uris": 10375,
-  "parsed_candidates": 6553,
-  "deduped_candidates": 2209,
+  "extracted_uris": 10206,
+  "parsed_candidates": 6459,
+  "deduped_candidates": 2134,
   "probe_limit": 900,
   "probe_input": 900,
   "live_results": 900,
@@ -44,6 +44,6 @@
     "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no9.txt: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no9.txt",
     "https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no10.txt: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/V2RAYCONFIGSPOOL/V2RAY_SUB/refs/heads/main/v2ray_configs_no10.txt"
   ],
-  "duration_sec": 12.05,
+  "duration_sec": 10.864,
   "output_nonempty": true
 }
